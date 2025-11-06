@@ -16,17 +16,6 @@ import static org.junit.jupiter.api.Assertions.*;
 public class PageObjectMetaFirstPageOrder {
 	private WebDriver driver;
 	WebElement element;
-	//	// Значение переменной Имя
-	String name; //= "Марк";
-	//	// Значение переменной Фамилия
-	String surname; //= "Петров";
-	//	// Значение переменной Адрес
-	String adress;// = "г. Москва, улица Новая д.3 кв.1";
-	//	// Значение переменной Адрес
-	String metroStation; //= "Черкизовская";
-	//	// Значение переменной Телефон
-	String phoneNumber; //= "+79101234567";
-
 
 	// 1-я страница Заказа
 	// Локатор для "верхней" кнопки "Заказать" Главной страницы

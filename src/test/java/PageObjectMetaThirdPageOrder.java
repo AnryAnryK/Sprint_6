@@ -15,40 +15,22 @@ public class PageObjectMetaThirdPageOrder {
 	String dateOfDeliverOrderInCheckPage = "25 августа";
 	// Локатор поля Имя на финальной странице Заказа
 	By checkNameLocator = By.xpath("(.//*[@class=\"Track_Value__15eEX\"])[1]");
-//	By checkNameLocator = By.xpath(".//*[contains(text(),'"+name+"')]");
-	// By checkNameLocator = By.xpath(".//*[text()='"+name+"']");
-	// private final By checkNameLocator; // = By.xpath(".//*[text()='Марк']");
 	// Локатор поля Фамилии на финальной странице Заказа
 	By checkSurnameLocator = By.xpath("(.//*[@class=\"Track_Value__15eEX\"])[2]");
-//	By checkSurnameLocator = By.xpath(".//*[text()='"+surname+"']");
-	// private final By checkSurnameLocator; // = By.xpath(".//*[text()='Петров']");
 	// Локатор поля Адрес на финальной странице Заказа
 	By checkAdressLocator = By.xpath("(.//*[@class=\"Track_Value__15eEX\"])[3]");
-//	By checkAdressLocator = By.xpath(".//*[text()='"+adress+"']");
-	// private final By checkAdressLocator; // = By.xpath(".//*[text()='г. Москва, улица Новая д.3 кв.1']");
 	// Локатор поля Метро на финальной странице Заказа
 	By checkMetroStationLocator = By.xpath(".//*[@class='Track_Circle__3rizg']");  // здесь БАГ !!! - я выбираю метро Черкизовская, а на странице подтверждения обычно отображается Преображенская площадь !!!
-	// private final By checkMetroStationLocator; // = By.xpath(".//*[@class='Track_Circle__3rizg']");  // здесь БАГ !!! - я выбираю метро Черкизовская, а на странице подтверждения обычно отображается Преображенская площадь !!!
 	// Локатор поля Телефон на финальной странице Заказа
 	By checkPhoneNumberLocator= By.xpath("(.//*[@class=\"Track_Value__15eEX\"])[5]");
-//	By checkPhoneNumberLocator= By.xpath(".//*[text()='"+phoneNumber+"']");
-	// private final By checkPhoneNumberLocator; // = By.xpath(".//*[text()='+79101234567']");
 	// Локатор поля Дата доставки на финальной странице Заказа
 	By checkDateOfDeliverOrderLocator= By.xpath("(.//*[@class=\"Track_Value__15eEX\"])[6]");   // здесь БАГ !!! - я ввожу 25 августа, а на странице подтверждения 26 августа !!!
-//	By checkDateOfDeliverOrderLocator= By.xpath(".//*[contains(text(), 'января')]");   // здесь БАГ !!! - я ввожу 25 августа, а на странице подтверждения 26 августа !!!
-	// private final By checkDateOfDeliverOrderLocator; // = By.xpath(".//*[contains(text(), 'августа')]");   // здесь БАГ !!! - я ввожу 25 августа, а на странице подтверждения 26 августа !!!
 	// Локатор поля Срок аренды на финальной странице Заказа
 	By checkRentalPeriodOfDeliverOrderLocator= By.xpath("(.//*[@class=\"Track_Value__15eEX\"])[7]");
-//	By checkRentalPeriodOfDeliverOrderLocator= By.xpath(".//*[text()='сутки']");
-	// private final By checkRentalPeriodOfDeliverOrderLocator; // = By.xpath(".//*[text()='сутки']");
 	// Локатор поля Цвет на финальной странице Заказа
 	By checkBlackColorOfScooterLocator= By.xpath("(.//*[@class=\"Track_Value__15eEX\"])[8]");
-//	By checkBlackColorOfScooterLocator= By.xpath(".//*[text()='серая безысходность']");
-	// private final By checkBlackColorOfScooterLocator; // = By.xpath(".//*[text()='чёрный жемчуг']");
 	// Локатор поля Комментарий на финальной странице Заказа
 	By checkCommentForCourierOfDeliverOrderLocator = By.xpath("(.//*[@class=\"Track_Value__15eEX\"])[9]");
-//	By checkCommentForCourierOfDeliverOrderLocator = By.xpath(".//*[text()='Вези аккуратно !']");
-	// private final By checkCommentForCourierOfDeliverOrderLocator; // = By.xpath(".//*[text()='Вези аккуратно !']");
 
 
 

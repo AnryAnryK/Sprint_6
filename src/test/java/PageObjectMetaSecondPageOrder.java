@@ -13,11 +13,6 @@ public class PageObjectMetaSecondPageOrder {
 
 	private WebDriver driver;
 
-	// Значение переменной даты Когда привезти самокат
-	String dateOfDeliverOrder; // = "25.08.2025";
-	// Значение переменной Комментарий для курьера
-	String commentForCourierOfDeliverOrder; // = "Вези аккуратно !";
-
 	// 2-я страница Заказа
 	// Локатор кнопки Когда привезти самокат
 	private final By dateOfDeliverOrderLocator = By.xpath(".//*[@placeholder='* Когда привезти самокат']");

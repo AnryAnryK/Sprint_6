@@ -26,7 +26,7 @@ class PageObjectParametrisedRentScooterTests {
 
 	@ParameterizedTest
 	@MethodSource("credentialsProvider")
-	void testMetaForFillAllStringsInOrder(String name, String surname, String adress, String metroStation, String phoneNumber, String dateOfDeliverOrder, String commentForCourierOfDeliverOrder, boolean expectedResult) throws Exception {
+	void testMetaForFillAllStringsInOrder(String name, String surname, String adress, String metroStation, String phoneNumber, String dateOfDeliverOrder, String commentForCourierOfDeliverOrder) throws Exception {
 		PageObjectMetaFirstPageOrder pageObjectMetaFirstPageOrder = new PageObjectMetaFirstPageOrder(driver);
 		PageObjectMetaSecondPageOrder pageObjectMetaSecondPageOrder = new PageObjectMetaSecondPageOrder(driver);
 		PageObjectMetaThirdPageOrder pageObjectMetaThirdPageOrder = new PageObjectMetaThirdPageOrder(driver);
@@ -41,8 +41,8 @@ class PageObjectParametrisedRentScooterTests {
 	}
 	private static Stream<Arguments> credentialsProvider() {
 		return Stream.of(
-				Arguments.of("Марк", "Петров", "г. Москва, улица Новая д.3 кв.1", "Черкизовская", "+79101234567", "25.08.2025", "Вези аккуратно !", true),
-				Arguments.of("Павел", "Антонов", "г. Ленинград, улица Старая д.2 кв.4", "Черкизовская", "+79107654321", "21.01.2021", "Главное, чтобы был исправный !", true)
+				Arguments.of("Марк", "Петров", "г. Москва, улица Новая д.3 кв.1", "Черкизовская", "+79101234567", "25.08.2025", "Вези аккуратно !"),
+				Arguments.of("Павел", "Антонов", "г. Ленинград, улица Старая д.2 кв.4", "Черкизовская", "+79107654321", "21.01.2021", "Главное, чтобы был исправный !")
 		);
 	}
 
